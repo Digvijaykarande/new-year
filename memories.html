@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our Little Journey 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="memories.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div class="hearts"></div>
+
+  <header class="hero">
+    <h1>Our Little Journey 💕</h1>
+    <p>A thread made of moments, smiles & memories</p>
+  </header>
+
+  <!-- THREAD -->
+  <svg class="thread" viewBox="0 0 200 2000" preserveAspectRatio="none">
+    <path id="threadPath"
+      d="M100 0 
+         C120 150, 80 300, 100 450
+         C120 600, 80 750, 100 900
+         C120 1050, 80 1200, 100 1350
+         C120 1500, 80 1650, 100 1800"
+      fill="none"
+      stroke="url(#grad)"
+      stroke-width="4"
+      stroke-linecap="round"
+    />
+    <defs>
+      <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#ffb6c1"/>
+        <stop offset="100%" stop-color="#ff69b4"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- MEMORY CARDS -->
+  <section class="memories">
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>13-03-2024</span>💬starting...</span>
+        <img src="13-3-25.jpeg" />
+        <p>Farewell day, she text me , journey started.</p>
+      </div>
+    </div>
+
+    <div class="memory right">
+      <div class="card">
+        <span class="tag"><span>20-03-2024</span>😊The praposal</span>
+        <img src="20-3-25.jfif" />
+        <p>We both say I love you for the first time.</p>
+      </div>
+    </div>
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>04-04-2024</span>🌸First Date</span>
+        <img src="image3.jpg" />
+        <p>First time I hold her hand🫠💖.</p>
+      </div>
+    </div>
+
+    <div class="memory right">
+      <div class="card">
+        <span class="tag"><span>05-04-2024</span>Exam days..</span>
+        <img src="exam.jpeg" />
+        <p>You made ordinary moments feel warm and special.</p>
+      </div>
+    </div>
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>11-04-2024</span>🌸Best Day</span>
+        <img src="11-4-25.jpeg" />
+        <p>4th date. First kiss... 💖.</p>
+      </div>
+    </div>
+
+    <div class="memory right">
+      <div class="card">
+        <span class="tag"><span>14-04-2024</span>First Gift🎁</span>
+        <img src="14-4-25.jpeg"/>
+        <p>You made ordinary moments feel warm and special.</p>
+      </div>
+    </div>
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>25-06-2025</span>🌸Another special date</span>
+        <img src="25-6-25.jpeg" />
+        <p>Day with her is best thing to me....💫.</p>
+      </div>
+    </div>
+
+     <div class="memory right">
+      <div class="card">
+        <span class="tag"><span>12-07-2025</span>🌸Another date</span>
+        <img src="12-7-25.jpeg" />
+        <p>Day in her arms😍.
+      </div>
+    </div>
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>04-09-2025</span>Date after long timeeeee..</span>
+        <img src="4-9-25.jpeg"/>
+        <p>without you days feels like years🫤</p>
+      </div>
+    </div>
+
+    <div class="memory right">
+      <div class="card">
+        <span class="tag"><span>07-09-2025</span>🌸First long trip..</span>
+        <img src="trip.jpeg" />
+        <p>with you everything feels new and cute🥰🛵.
+      </div>
+    </div>
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>04-11-2025</span>Cute Date</span>
+        <img src="4-11-25.jpeg"/>
+        <p>Love,Drama,Care ...😁❤️</p>
+      </div
+      </div>
+
+    <div class="memory right">
+      <div class="card">
+        <span class="tag"><span>13-12-2025</span>My BirthDay😎🎂</span>
+        <img src="13-12-25.jpeg" />
+        <p>Best BirthDay😎🎂 ever.. first birthday with her. </p>
+      </div>
+    </div>
+
+    <div class="memory left">
+      <div class="card">
+        <span class="tag"><span>31-12-2025</span>Last Date of this Year😕💕</span>
+        <img src="31-12-25.jfif"/>
+        <p>Too much fun and love..❤️</p>
+      </div>
+    </div>
+
+    <div class="memory center">
+      <div class="card final">
+        <span class="tag">At last</span>
+        <p>Wish you happy new Year my Love... Love you Vaishnavi💕. 
+          Thank you for making this year so special❤️🥹🥺
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="memories.js"></script>
+</body>
+</html>

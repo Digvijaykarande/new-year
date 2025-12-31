@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0f1021, #2b1055);
+  color: white;
+}
+
+/* BLURRED BACKGROUND */
+.bg-container {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.bg-img {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 20px;
+  object-fit: cover;
+  opacity: 0.85;
+  animation: float 12s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-25px) translateX(15px); }
+  100% { transform: translateY(0px) translateX(0px); }
+}
+
+/* CENTER BOX */
+.center-box {
+  position: relative;
+  z-index: 5;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  backdrop-filter: blur(6px);
+}
+
+.title {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  margin-bottom: 10px;
+  animation: fadeUp 1.2s ease;
+}
+
+.subtitle {
+  opacity: 0.85;
+  margin-bottom: 25px;
+  animation: fadeUp 1.6s ease;
+}
+
+/* COUNTDOWN */
+.countdown {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.time-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 14px 16px;
+  border-radius: 16px;
+  min-width: 70px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.2);
+  animation: pulse 2.5s infinite;
+}
+
+.time-box span {
+  font-size: 1.5rem;
+  font-weight: 600;
+  display: block;
+}
+
+.time-box small {
+  opacity: 0.8;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+/* BUTTON */
+.enter-btn {
+  margin-top: 10px;
+  padding: 14px 32px;
+  border-radius: 40px;
+  border: none;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+  color: #222;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+}
+
+.enter-btn:hover {
+  transform: scale(1.08);
+}
+
+/* Fade animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

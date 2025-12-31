@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1b1140, #090b1d);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Floating hearts */
+.hearts::before {
+  content: "💗 💕 💖 💞 💓";
+  position: fixed;
+  inset: 0;
+  font-size: 70px;
+  opacity: 0.25;
+  animation: floatHearts 10s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes floatHearts {
+  from { transform: translateY(100px); }
+  to { transform: translateY(-500px); }
+}
+
+/* Header */
+.hero {
+  text-align: center;
+  padding: 80px 20px 40px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero p {
+  opacity: 0.85;
+}
+
+/* Thread */
+.thread {
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 8000px;
+  z-index: 1;
+  filter: drop-shadow(0 0 12px rgba(255,105,180,0.6));
+}
+
+/* Memories */
+.memories {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+  padding-bottom: 150px;
+  z-index: 2;
+}
+
+.memory {
+  width: 50%;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.memory.left { left: 0; text-align: right; }
+.memory.right { left: 50%; text-align: left; }
+.memory.center { width: 100%; text-align: center; }
+
+.card {
+  display: inline-block;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  padding: 20px;
+  max-width: 320px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 14px;
+  margin: 10px 0;
+}
+
+.tag {
+  display: flex;
+    color: #ffb6c1;
+    font-weight: 600;
+    align-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Final */
+.final {
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .thread {
+    left: 20px;
+  }
+
+  .memory,
+  .memory.left,
+  .memory.right {
+    width: 100%;
+    left: 0;
+    padding-left: 50px;
+    text-align: left;
+  }
+}
